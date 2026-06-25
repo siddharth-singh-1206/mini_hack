@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Contact & Registration Form</title>
+  <!-- Link to the global stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. NAVIGATION BAR
+       ========================================== -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo">
+        <div class="logo-dot"></div>
+        TaskFlow
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="product.html" class="nav-link">Product</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       2. HEADER TEXT SECTION
+       ========================================== -->
+  <main>
+    <section style="background: radial-gradient(circle at 50% 50%, #f8fafc 0%, #f1f5f9 100%); padding: 50px 0 20px 0;">
+      <div class="container text-center" style="max-width: 700px;">
+        <span class="badge">Get in Touch</span>
+        <h1 style="font-size: 2.75rem; font-weight: 800; margin-bottom: 15px;">Book a Demo or Register interest</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem;">
+          Have questions about pricing, setup, or features? Fill out the form below, and our team will get back to you within 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         3. CONTACT FORM & INFO SECTION
+         ========================================== -->
+    <section>
+      <div class="container contact-grid">
+        
+        <!-- Left Side: Contact Information Cards -->
+        <div class="contact-info">
+          <h2>Contact Info</h2>
+          <p style="color: var(--text-muted); margin-bottom: 25px;">
+            Want to write directly? Reach us via any of the communication channels listed here.
+          </p>
+          
+          <ul class="contact-info-list">
+            <li>
+              <div class="contact-info-icon">✉</div>
+              <div>
+                <strong>Email Address</strong>
+                <p>support@taskflow.io</p>
+              </div>
+            </li>
+            <li>
+              <div class="contact-info-icon">📞</div>
+              <div>
+                <strong>Phone Number</strong>
+                <p>+1 (555) 019-2834</p>
+              </div>
+            </li>
+            <li>
+              <div class="contact-info-icon">📍</div>
+              <div>
+                <strong>Global Headquarters</strong>
+                <p>100 Pine Street, San Francisco, CA 94111</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Right Side: The Form Card -->
+        <div class="contact-card">
+          <!-- Form submits locally (mocked action) and uses HTML5 validation -->
+          <form action="#" method="GET">
+            
+            <!-- Full Name Field -->
+            <div class="form-group">
+              <label for="fullname">Full Name *</label>
+              <input type="text" id="fullname" name="fullname" class="form-control" placeholder="Sarah Connor" required>
+            </div>
+            
+            <!-- Form Grid: Email & Phone Number -->
+            <div class="form-grid-2">
+              <!-- Email Field -->
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="sarah@skynet.com" required>
+              </div>
+              
+              <!-- Phone Number Field -->
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+1 (555) 012-3456" pattern="[+0-9\s\-()]{7,20}" title="Please enter a valid telephone number (7 to 20 digits, spaces/hyphens allowed)">
+              </div>
+            </div>
+            
+            <!-- Date Field (Demo Booking Date) -->
+            <div class="form-group">
+              <label for="demo-date">Select Date for Call *</label>
+              <input type="date" id="demo-date" name="demo_date" class="form-control" required>
+            </div>
+            
+            <!-- Dropdown Selection -->
+            <div class="form-group">
+              <label for="inquiry-type">Reason for Inquiry *</label>
+              <select id="inquiry-type" name="inquiry_type" class="form-control" required>
+                <option value="" disabled selected>-- Select an option --</option>
+                <option value="demo">Book a Product Demo</option>
+                <option value="sales">Sales & Custom Pricing</option>
+                <option value="support">Technical Support</option>
+                <option value="partners">Partnership Interest</option>
+                <option value="other">General Question</option>
+              </select>
+            </div>
+            
+            <!-- Radio Buttons (Team Size) -->
+            <div class="form-options-group">
+              <span class="form-options-title">Company / Team Size *</span>
+              <div class="options-flex">
+                <label class="option-label">
+                  <input type="radio" name="team_size" value="1-5" required>
+                  1 - 5 members
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="team_size" value="6-20">
+                  6 - 20 members
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="team_size" value="21-100">
+                  21 - 100 members
+                </label>
+                <label class="option-label">
+                  <input type="radio" name="team_size" value="101+">
+                  100+ members
+                </label>
+              </div>
+            </div>
+            
+            <!-- Checkboxes (Features of Interest) -->
+            <div class="form-options-group">
+              <span class="form-options-title">Features You Are Interested In (Select all that apply)</span>
+              <div class="options-flex">
+                <label class="option-label">
+                  <input type="checkbox" name="interest_features" value="boards">
+                  Kanban Boards
+                </label>
+                <label class="option-label">
+                  <input type="checkbox" name="interest_features" value="analytics">
+                  Analytics & Logs
+                </label>
+                <label class="option-label">
+                  <input type="checkbox" name="interest_features" value="timeline">
+                  Gantt Timelines
+                </label>
+                <label class="option-label">
+                  <input type="checkbox" name="interest_features" value="integrations">
+                  Tool Integrations
+                </label>
+              </div>
+            </div>
+            
+            <!-- Text Area -->
+            <div class="form-group">
+              <label for="message">Your Message / Requirements *</label>
+              <textarea id="message" name="message" class="form-control" rows="5" placeholder="Let us know what your team is looking to achieve..." required></textarea>
+            </div>
+            
+            <!-- Form Action Buttons -->
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-outline-muted">Reset Form</button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       4. FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- About/Logo Column -->
+      <div class="footer-about">
+        <a href="index.html" class="logo footer-logo" style="color: #ffffff;">
+          <div class="logo-dot"></div>
+          TaskFlow
+        </a>
+        <p>A simple, visual, and beautiful platform that empowers remote teams to coordinate tasks, organize sprints, and deliver quality products.</p>
+      </div>
+      
+      <!-- Sitemap Links Column -->
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Product Details</a></li>
+          <li><a href="about.html">About Team</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources Column -->
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Guides</a></li>
+          <li><a href="#">System Status</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact/Details Column -->
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>Email: hello@taskflow.io</p>
+        <p>Phone: +1 (555) 019-2834</p>
+        <p>Address: 100 Pine Street, San Francisco, CA 94111</p>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright & Socials -->
+    <div class="container" style="padding: 0;">
+      <div class="footer-bottom">
+        <p>&copy; 2026 TaskFlow Inc. All rights reserved. Built as a beginner-level responsive prototype.</p>
+        <!-- Styled HTML social icons -->
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-icon" aria-label="GitHub">GH</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

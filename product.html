@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Product Showcase & Pricing Plans</title>
+  <!-- Link to the global stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. NAVIGATION BAR
+       ========================================== -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo">
+        <div class="logo-dot"></div>
+        TaskFlow
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="product.html" class="nav-link active">Product</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       2. PRODUCT OVERVIEW SECTION
+       ========================================== -->
+  <main>
+    <section style="background: radial-gradient(circle at 10% 90%, #f1f5f9 0%, var(--bg-primary) 100%);">
+      <div class="container text-center" style="max-width: 800px; padding-bottom: 20px;">
+        <span class="badge">Deep Dive</span>
+        <h1 style="font-size: 3rem; font-weight: 800; margin-bottom: 20px; line-height: 1.2;">Unleash your team's visual potential</h1>
+        <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 0;">
+          Explore why TaskFlow is chosen by over 12,000 product designers, developers, and agile managers worldwide to streamline day-to-day operations.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         3. KEY FEATURES DETAIL
+         ========================================== -->
+    <section>
+      <div class="container">
+        <!-- Feature 1: Side by side layout -->
+        <div class="benefits-layout" style="margin-bottom: 80px;">
+          <div class="benefits-content">
+            <h3 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 15px; color: var(--text-dark);">Custom Kanban Workflows</h3>
+            <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">
+              Not every project is built the same way. TaskFlow allows you to customize your task columns, cards, and labels. Categorize by sprint, difficulty, or team department.
+            </p>
+            <ul style="list-style: none; padding-left: 0;">
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Drag-and-drop easy interface
+              </li>
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Custom swimlanes and column filters
+              </li>
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Color-coded tags for priorities
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Column 2 visual dashboard card -->
+          <div class="benefits-image" style="background-color: var(--bg-secondary); flex: 1.1;">
+            <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: 600; font-size: 0.9rem;">Kanban Board</span>
+              <span style="font-size: 0.8rem; background-color: #f1f5f9; padding: 2px 8px; border-radius: 4px; color: var(--text-muted);">Active Sprint</span>
+            </div>
+            <!-- Pure CSS column mockups -->
+            <div style="display: flex; gap: 10px;">
+              <div style="flex: 1; background-color: #f8fafc; border: 1px dashed var(--border-color); padding: 10px; border-radius: 6px;">
+                <span style="font-size: 0.75rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 8px;">To Do</span>
+                <div style="background-color: white; border: 1px solid var(--border-color); padding: 8px; border-radius: 4px; box-shadow: var(--shadow-sm); font-size: 0.75rem; margin-bottom: 6px; font-weight: 500;">Design Figma UI</div>
+                <div style="background-color: white; border: 1px solid var(--border-color); padding: 8px; border-radius: 4px; box-shadow: var(--shadow-sm); font-size: 0.75rem; font-weight: 500;">Write CSS styles</div>
+              </div>
+              <div style="flex: 1; background-color: #f8fafc; border: 1px dashed var(--border-color); padding: 10px; border-radius: 6px;">
+                <span style="font-size: 0.75rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 8px;">In Progress</span>
+                <div style="background-color: white; border: 1px solid #c7d2fe; border-left: 3px solid var(--primary-color); padding: 8px; border-radius: 4px; box-shadow: var(--shadow-sm); font-size: 0.75rem; font-weight: 500;">HTML Layout skeleton</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2: Reversed side by side layout -->
+        <div class="benefits-layout" style="flex-direction: row-reverse;">
+          <div class="benefits-content">
+            <h3 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 15px; color: var(--text-dark);">Velocity & Milestone Tracking</h3>
+            <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">
+              Easily forecast when tasks will be finished. Set milestones, assign story points, and review charts that track output velocity per sprint.
+            </p>
+            <ul style="list-style: none; padding-left: 0;">
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Burn-down charts and velocity logs
+              </li>
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Live tracking on timeline/Gantt views
+              </li>
+              <li style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px; font-weight: 500;">
+                <span style="color: var(--secondary-color); font-weight: bold;">✓</span> Automatic notification reminders
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Column 2 visual data chart mockup -->
+          <div class="benefits-image" style="background-color: var(--bg-secondary); flex: 1.1;">
+            <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: 600; font-size: 0.9rem;">Team Velocity</span>
+              <span style="font-size: 0.8rem; color: var(--secondary-color); font-weight: 600;">88% Completed</span>
+            </div>
+            <div style="height: 100px; display: flex; align-items: flex-end; justify-content: space-around; gap: 15px; border-bottom: 2px solid var(--border-color);">
+              <div style="width: 25px; height: 35%; background-color: #cbd5e1; border-radius: 4px 4px 0 0;"></div>
+              <div style="width: 25px; height: 60%; background-color: #cbd5e1; border-radius: 4px 4px 0 0;"></div>
+              <div style="width: 25px; height: 85%; background-color: var(--secondary-color); border-radius: 4px 4px 0 0;"></div>
+            </div>
+            <p style="font-size: 0.75rem; text-align: center; margin-top: 10px; color: var(--text-muted);">Weekly sprint points comparison</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4. PRICING SECTION
+         ========================================== -->
+    <section id="pricing" style="background-color: #ffffff; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <h2>Simple, Transparent Plans</h2>
+          <p>Choose the workspace tier that fits your team's size. No hidden fees.</p>
+        </div>
+        
+        <!-- Pricing Cards Grid -->
+        <div class="pricing-grid">
+          <!-- Card 1: Starter -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Free Starter</h3>
+              <p>For individuals and tiny teams starting out.</p>
+            </div>
+            <div class="pricing-price">$0<span>/ month</span></div>
+            <a href="contact.html" class="btn btn-outline-muted" style="margin-top: 15px;">Sign Up Free</a>
+            <ul class="pricing-features">
+              <li>Up to 5 team members</li>
+              <li>3 active project boards</li>
+              <li>Basic task tags and descriptions</li>
+              <li>File uploads (up to 5MB)</li>
+              <li>Community forum support</li>
+            </ul>
+          </div>
+          
+          <!-- Card 2: Pro (Recommended) -->
+          <div class="pricing-card popular">
+            <div class="popular-badge">Recommended</div>
+            <div class="pricing-header">
+              <h3>Pro Team</h3>
+              <p>For growing startups and scaling workflows.</p>
+            </div>
+            <div class="pricing-price">$12<span>/ user / mo</span></div>
+            <a href="contact.html" class="btn btn-primary" style="margin-top: 15px;">Start Free Trial</a>
+            <ul class="pricing-features">
+              <li>Unlimited team members</li>
+              <li>Unlimited project boards</li>
+              <li>Timeline & Gantt chart views</li>
+              <li>Advanced metrics & velocity reports</li>
+              <li>File uploads (up to 100MB)</li>
+              <li>Priority email support</li>
+            </ul>
+          </div>
+          
+          <!-- Card 3: Enterprise -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise</h3>
+              <p>For large organizations needing custom scaling.</p>
+            </div>
+            <div class="pricing-price">Custom<span>/ year</span></div>
+            <a href="contact.html" class="btn btn-outline-muted" style="margin-top: 15px;">Contact Sales</a>
+            <ul class="pricing-features">
+              <li>Dedicated cloud infrastructure</li>
+              <li>SAML SSO / Active Directory login</li>
+              <li>Unlimited file attachment sizes</li>
+              <li>Custom APIs and webhooks</li>
+              <li>Dedicated customer success manager</li>
+              <li>24/7 Phone support & uptime SLA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         5. CUSTOMER TESTIMONIALS
+         ========================================== -->
+    <section>
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <h2>What Teams Are Saying</h2>
+          <p>Read opinions from industry leaders who restructured their daily workloads.</p>
+        </div>
+        
+        <!-- Testimonials Grid -->
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              "TaskFlow transformed our remote workflow. We shifted from endless messaging back-and-forth to structured task cards, saving our design team hours every single week."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar blue">SC</div>
+              <div>
+                <p class="author-name">Sarah Chen</p>
+                <p class="author-title">VP of Design, TechCorp</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              "As a developer, I appreciate how simple and fast the interface is. No bloated features, just drag-and-drop boards that reflect code sprint updates immediately."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar emerald">AR</div>
+              <div>
+                <p class="author-name">Alex Rivera</p>
+                <p class="author-title">Lead Frontend Dev, SaaSify</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              "The custom milestones and visual velocity charts helped us align our marketing campaigns with our engineering roadmap. A game changer for cross-team coordination."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar purple">MP</div>
+              <div>
+                <p class="author-name">Maya Patel</p>
+                <p class="author-title">Director of Product, CollabHub</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         6. FAQ SECTION (HTML5 Accordion)
+         ========================================== -->
+    <section style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Find answers to common inquiries about workspace setup and user accounts.</p>
+        </div>
+        
+        <!-- FAQ Accordion Accordance List -->
+        <div class="faq-list">
+          <!-- Question 1 -->
+          <details>
+            <summary>Is there a limit to how many users I can invite on the Free plan?</summary>
+            <p>
+              Yes, the Free plan supports up to 5 total team members per workspace. If your team expands, you can easily upgrade to our Pro Team tier to invite unlimited users.
+            </p>
+          </details>
+          
+          <!-- Question 2 -->
+          <details>
+            <summary>Can I import existing data from Trello or Jira?</summary>
+            <p>
+              Absolutely! TaskFlow includes a built-in migrator. You can upload CSV files or log in via integration keys to copy cards, lists, descriptions, and comments in one click.
+            </p>
+          </details>
+          
+          <!-- Question 3 -->
+          <details>
+            <summary>Do you offer discounts for non-profit or educational accounts?</summary>
+            <p>
+              Yes, we offer up to a 50% discount for verified educational institutes, students, and registered non-profit organizations. Reach out via our Contact form to request an invite.
+            </p>
+          </details>
+          
+          <!-- Question 4 -->
+          <details>
+            <summary>Is my data secure in the TaskFlow cloud?</summary>
+            <p>
+              Security is our highest priority. All connections use TLS 1.3 encryption, and data is stored on SOC-2 compliant server nodes. Weekly backups are performed automatically.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       7. FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- About/Logo Column -->
+      <div class="footer-about">
+        <a href="index.html" class="logo footer-logo" style="color: #ffffff;">
+          <div class="logo-dot"></div>
+          TaskFlow
+        </a>
+        <p>A simple, visual, and beautiful platform that empowers remote teams to coordinate tasks, organize sprints, and deliver quality products.</p>
+      </div>
+      
+      <!-- Sitemap Links Column -->
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Product Details</a></li>
+          <li><a href="about.html">About Team</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources Column -->
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Guides</a></li>
+          <li><a href="#">System Status</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact/Details Column -->
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>Email: hello@taskflow.io</p>
+        <p>Phone: +1 (555) 019-2834</p>
+        <p>Address: 100 Pine Street, San Francisco, CA 94111</p>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright & Socials -->
+    <div class="container" style="padding: 0;">
+      <div class="footer-bottom">
+        <p>&copy; 2026 TaskFlow Inc. All rights reserved. Built as a beginner-level responsive prototype.</p>
+        <!-- Styled HTML social icons -->
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-icon" aria-label="GitHub">GH</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
